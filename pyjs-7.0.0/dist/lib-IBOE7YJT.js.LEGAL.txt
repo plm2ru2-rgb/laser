@@ -1,0 +1,13 @@
+Bundled license information:
+
+@emscripten-forge/mambajs/lib/index.js:
+  /*! Bundled license information:
+  
+  @esbuild-plugins/node-globals-polyfill/Buffer.js:
+    (*!
+     * The buffer module from node.js, for the browser.
+     *
+     * @author   Feross Aboukhadijeh <feross@feross.org> <http://feross.org>
+     * @license  MIT
+     *)
+  */

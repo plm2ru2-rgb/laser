@@ -1,0 +1,8 @@
+{
+  "pyjs": "./pyjs-7.0.0/dist/index.js",
+  "urls": [
+    "https://repo.prefix.dev/emscripten-forge/6x/emscripten-wasm32/pygame-ce-2.5.8-py314hff31f85_0.conda"
+  ],
+  "app": "app-8a8eaa0e5f212e3e.tar.gz",
+  "main": "main.py"
+}
